@@ -1,0 +1,109 @@
+lua/kickstart/plugins/neo-tree.lua
+  s_2de79438e689ff::t_0d2107b23dcabb 18-25
+  s_2de79438e689ff::t_afd645c408b3cb 17
+init.lua
+  s_83a1c47f5a1652::t_c1f249f998884c 1035
+  s_5a82c569b5055d::t_fe4802a5baf2a2 544
+  s_5ab910d9815f3a::t_505c0a6f4d2601 223-227
+  s_5c602a40151136::t_a779fc6bc858eb 829
+  s_6c18c5b88c5838::t_17627265456182 177-182
+  s_5c602a40151136::t_c87af5e3b570e9 719-721,727-733,830,907
+  s_ea7264af2a418a::t_7c0041cbfa8545 102,1029
+  s_5a82c569b5055d::t_5e56ab9d3012fa 517-524,835
+  s_6c18c5b88c5838::t_fafb8c1125928f 834
+  s_ec7627f32981f1::t_852de83f3ba5c3 848-860
+  s_6a043454f06bd9::t_5c63dbe7774086 959,962-964
+  s_d8a960667f6dca::t_59881ce243adea 170-172
+  s_d8a960667f6dca::t_e3b9e8458c991b 113
+  s_ec7627f32981f1::t_e9a3f1dc4eed45 812
+  s_6a043454f06bd9::t_6eeb912f5afde3 965
+  s_83a1c47f5a1652::t_f74aa9d2534b8a 815-826,831-833,838-843
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f4213025a0dd85c7685f5af1da5820af0b0cd4e5",
+  "prompts": {},
+  "sessions": {
+    "s_2de79438e689ff": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a87c80af-1f2c-48b8-abab-b82ade4c9ae7",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Kamil Alekberov <kamil.alekberov@eckoh.com>"
+    },
+    "s_5a82c569b5055d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f64d6de6-aa94-4517-8aa8-87db30cf6d87",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Kamil Alekberov <kamil.alekberov@eckoh.com>"
+    },
+    "s_5ab910d9815f3a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f338f873-d8bc-4a81-ad53-5dacb5441d70",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Kamil Alekberov <kamil.alekberov@eckoh.com>"
+    },
+    "s_5c602a40151136": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "118eb1c9-1683-4fb7-b012-9c942f6dbf1a",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Kamil Alekberov <kamil.alekberov@eckoh.com>"
+    },
+    "s_6a043454f06bd9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cafd5c77-a14d-4f74-9f49-2d52a50b9bfd",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Kamil Alekberov <kamil.alekberov@eckoh.com>"
+    },
+    "s_6c18c5b88c5838": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c4048399-cf02-4dcd-93f7-89c97ea74bd0",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Kamil Alekberov <kamil.alekberov@eckoh.com>"
+    },
+    "s_83a1c47f5a1652": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4600595f-746a-4d4c-996f-b52253a7989e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Kamil Alekberov <kamil.alekberov@eckoh.com>"
+    },
+    "s_d8a960667f6dca": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fb91e54b-e4d8-4e1f-8cfd-87980b03f945",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Kamil Alekberov <kamil.alekberov@eckoh.com>"
+    },
+    "s_ea7264af2a418a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2e133b2e-3345-4d76-96a1-84d88cb8cd16",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Kamil Alekberov <kamil.alekberov@eckoh.com>"
+    },
+    "s_ec7627f32981f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "badab7a4-6b72-4e86-9933-8c157dff8314",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Kamil Alekberov <kamil.alekberov@eckoh.com>"
+    }
+  }
+}
