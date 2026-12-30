@@ -14,6 +14,15 @@ require('neo-tree').setup {
     window = {
       mappings = {
         ['\\'] = 'close_window',
+        ['l'] = function(state)
+          local node = state.tree:get_node()
+          if node.type == 'directory' then
+            require('neo-tree.sources.filesystem.commands').toggle_node(state)
+          else
+            require('neo-tree.sources.filesystem.commands').open(state)
+            require('neo-tree.command').execute { action = 'close' }
+          end
+        end,
       },
     },
   },
