@@ -12,3 +12,6 @@ spell/
 nvim-pack-lock.json
 
 .DS_Store
+
+# Locally vendored plugins (e.g. copilot.vim)
+pack/
